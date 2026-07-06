@@ -1,0 +1,12 @@
+.contenedor-mapa {
+  background-color: var(--bg-superficie);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+  margin-top: 2rem;
+}
+.mapa-marco {
+  margin-top: 1rem;
+  overflow: hidden;
+  border-radius: 8px;
+}

@@ -1,0 +1,33 @@
+.grid-equipo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.tarjeta-miembro {
+  background-color: var(--bg-principal);
+  border: 1px solid var(--borde);
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.img-miembro {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid var(--primario);
+}
+
+.tarjeta-miembro h4 {
+  color: var(--texto);
+  margin-bottom: 0.25rem;
+}
+
+.tarjeta-miembro p {
+  color: var(--secundario);
+  font-size: 0.9rem;
+}

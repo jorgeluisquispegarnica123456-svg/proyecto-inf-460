@@ -1,0 +1,54 @@
+.seccion-galeria {
+  margin: 2rem 0;
+}
+
+.subtitulo-galeria {
+  color: var(--secundario);
+  margin-bottom: 2rem;
+}
+
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.tarjeta-galeria {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.tarjeta-galeria:hover {
+  transform: translateY(-5px);
+}
+
+.contenedor-img {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.contenedor-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-galeria {
+  padding: 1.5rem;
+}
+
+.info-galeria h3 {
+  color: var(--primario);
+  margin-bottom: 0.5rem;
+}
+
+.info-galeria p {
+  color: var(--texto);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}

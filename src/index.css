@@ -1,0 +1,71 @@
+/* --- CONFIGURACIÓN DE TEMAS (3 Combinaciones de color)  --- */
+:root, [data-theme="claro"] {
+  --bg-principal: #f8f9fa;
+  --bg-superficie: #ffffff;
+  --texto: #212529;
+  --primario: #0d6efd;
+  --secundario: #6c757d;
+  --borde: #dee2e6;
+}
+
+[data-theme="oscuro"] {
+  --bg-principal: #121212;
+  --bg-superficie: #1e1e1e;
+  --texto: #f8f9fa;
+  --primario: #3700b3;
+  --secundario: #03dac6;
+  --borde: #333333;
+}
+
+[data-theme="calido"] {
+  --bg-principal: #fdf6e3;
+  --bg-superficie: #eee8d5;
+  --texto: #586e75;
+  --primario: #b58900;
+  --secundario: #cb4b16;
+  --borde: #93a1a1;
+}
+
+/* --- TAMAÑOS DE FUENTE  --- */
+[data-size="pequeno"] { font-size: 12px; }
+[data-size="medio"] { font-size: 14px; }
+[data-size="normal"] { font-size: 16px; }
+[data-size="grande"] { font-size: 20px; }
+[data-size="extragrande"] { font-size: 24px; }
+
+/* --- ESTILOS BASE RESPONSIVE [cite: 7, 9] --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-principal);
+  color: var(--texto);
+}
+
+/* Contenedor principal adaptable [cite: 7, 9] */
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Grid responsivo para tarjetas/galerías [cite: 7, 10] */
+.grid-responsivo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
