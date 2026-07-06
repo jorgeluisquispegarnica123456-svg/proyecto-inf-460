@@ -5,9 +5,21 @@ import './Navbar.css';
 
 export const Navbar: React.FC = () => {
   const { theme, setTheme, size, setSize, idioma, setIdioma } = useConfig();
+
+  // Diccionario con traducciones para cumplir los requisitos de idioma de las nuevas rutas
   const t = {
-    es: { inicio: 'Inicio', nosotros: 'Nosotros', galeria: 'Galería', contacto: 'Contacto', claro: 'Tema Claro', oscuro: 'Tema Oscuro', calido: 'Tema Cálido' },
-    en: { inicio: 'Home', nosotros: 'About Us', galeria: 'Gallery', contacto: 'Contact', claro: 'Light Theme', oscuro: 'Dark Theme', calido: 'Warm Theme' }
+    es: { 
+      inicio: 'Inicio', nosotros: 'Nosotros', galeria: 'Galería', contacto: 'Contacto',
+      servicios: 'Servicios', proyectos: 'Proyectos', blog: 'Blog', faq: 'FAQ',
+      terminos: 'Términos', privacidad: 'Privacidad',
+      claro: 'Tema Claro', oscuro: 'Tema Oscuro', calido: 'Tema Cálido' 
+    },
+    en: { 
+      inicio: 'Home', nosotros: 'About Us', galeria: 'Gallery', contacto: 'Contact',
+      servicios: 'Services', proyectos: 'Projects', blog: 'Blog', faq: 'FAQ',
+      terminos: 'Terms', privacidad: 'Privacy',
+      claro: 'Light Theme', oscuro: 'Dark Theme', calido: 'Warm Theme' 
+    }
   }[idioma];
 
   return (
@@ -17,6 +29,14 @@ export const Navbar: React.FC = () => {
         <Link to="/nosotros">{t.nosotros}</Link>
         <Link to="/galeria">{t.galeria}</Link>
         <Link to="/contacto">{t.contacto}</Link>
+        
+        {/* Aquí vinculamos las páginas restantes del 5 al 10 */}
+        <Link to="/servicios">{t.servicios}</Link>
+        <Link to="/proyectos">{t.proyectos}</Link>
+        <Link to="/blog">{t.blog}</Link>
+        <Link to="/faq">{t.faq}</Link>
+        <Link to="/terminos">{t.terminos}</Link>
+        <Link to="/privacidad">{t.privacidad}</Link>
       </div>
 
       <div className="nav-controls">
@@ -35,7 +55,7 @@ export const Navbar: React.FC = () => {
           <option value="extragrande">Extra Grande</option>
         </select>
 
-        {/* Cambiar Combinación de 3 Colores */}
+        {/* Cambiar Combinación de Colores */}
         <select value={theme} onChange={(e) => setTheme(e.target.value as any)}>
           <option value="claro">{t.claro}</option>
           <option value="oscuro">{t.oscuro}</option>
